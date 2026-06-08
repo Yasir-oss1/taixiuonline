@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài Xỉu Online Đổi Thưởng Xanh Chín | Sân Chơi Giải Trí Đỉnh Cao</title>
+    <style>
+        :root {
+            --primary: #1a5f3f;
+            --accent: #2ecc71;
+            --dark: #0f2e22;
+            --light: #f8faf9;
+            --text: #1a1a1a;
+            --border: #e0e8e5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+            color: var(--text);
+            background: var(--light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+            color: white;
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 4rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #1f8449 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .hero a {
+            background: var(--accent);
+            color: var(--dark);
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(46, 204, 113, 0.3);
+        }
+
+        .hero a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(46, 204, 113, 0.4);
+        }
+
+        .content h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin: 2rem 0 1.5rem;
+            font-weight: 700;
+        }
+
+        .content p {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            color: #333;
+        }
+
+        .keyword-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            border-bottom: 2px solid transparent;
+        }
+
+        .keyword-link:hover {
+            color: var(--primary);
+            border-bottom-color: var(--accent);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .feature {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--accent);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+        }
+
+        .feature h4 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .feature p {
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .highlights {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            border: 2px solid var(--border);
+            margin: 2rem 0;
+        }
+
+        .highlights ol {
+            margin-left: 1.5rem;
+            color: #333;
+        }
+
+        .highlights li {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .highlights strong {
+            color: var(--primary);
+        }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 0 1.5rem;
+            }
+
+            section {
+                padding: 2.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Tài Xỉu Online</h1>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Tài Xỉu Online Đổi Thưởng Xanh Chín</h2>
+            <p>Sân Chơi Giải Trí Đỉnh Cao - Trải Nghiệm May Mắn Không Thể Bỏ Qua</p>
+            <a href="https://taixiuonline.fans/">Khám Phá Ngay</a>
+        </div>
+    </section>
+
+    <section class="container content">
+        <h3>Tài Xỉu Online Là Gì? Vì Sao Lại "Xanh Chín"?</h3>
+        <p>Tài Xỉu là trò chơi dựa trên kết quả tổng điểm của 3 viên xúc xắc. Người chơi dự đoán kết quả là Tài (từ 11 đến 17 điểm) hoặc Xỉu (từ 4 đến 10 điểm). Điểm đặc biệt của các cổng game đổi thưởng xanh chín nằm ở sự minh bạch, uy tín và công bằng.</p>
+        <p>"Xanh chín" là thuật ngữ chỉ những nhà cái hoạt động đúng luật, trả thưởng sòng phẳng, không gian lận, đảm bảo quyền lợi tối đa cho người chơi.</p>
+
+        <h3>Trải Nghiệm Hấp Dẫn Không Thể Bỏ Qua</h3>
+
+        <div class="features">
+            <div class="feature">
+                <h4>🎨 Giao Diện Đẹp Mắt</h4>
+                <p>Các nền tảng <a href="https://taixiuonline.fans/" class="keyword-link">tài xỉu online</a> được đầu tư đồ họa 3D sống động, âm thanh chân thực, mang lại cảm giác như đang chơi tại sòng bài thực thụ.</p>
+            </div>
+            <div class="feature">
+                <h4>💰 Đa Dạng Hình Thức Cược</h4>
+                <p>Ngoài cửa Tài và Xỉu cơ bản, người chơi còn có thể thử sức với cược bộ đôi, bộ ba, cược tổng số điểm cụ thể với tỷ lệ ăn thưởng khác nhau.</p>
+            </div>
+            <div class="feature">
+                <h4>⚡ Tỷ Lệ Đổi Thưởng Cao</h4>
+                <p>Hầu hết các cổng game uy tín đều áp dụng tỷ lệ 1:1 với hệ thống nạp/rút tiền tự động qua nhiều kênh, nhận thưởng chỉ trong vài phút.</p>
+            </div>
+            <div class="feature">
+                <h4>🎁 Khuyến Mãi Hấp Dẫn</h4>
+                <p>Người chơi mới được tặng 100% giá trị nạp đầu, hoàn trả cược thua, hoặc các giải đấu với quỹ thưởng cực lớn.</p>
+            </div>
+        </div>
+
+        <div class="highlights">
+            <h3 style="margin-top: 0; color: var(--primary);">Lưu Ý Quan Trọng Khi Chơi Tài Xỉu Online</h3>
+            <p>Mặc dù trò chơi mang tính giải trí cao, nhưng bạn cần:</p>
+            <ol>
+                <li><strong>Chọn nhà cái uy tín:</strong> Có giấy phép hoạt động rõ ràng, được cộng đồng đánh giá cao.</li>
+                <li><strong>Đặt giới hạn:</strong> Giới hạn về thời gian và số tiền cược để tránh sa đà.</li>
+                <li><strong>Quản lý thông minh:</strong> Hiểu rõ luật chơi, quản lý vốn hợp lý, không "all-in" cảm tính.</li>
+            </ol>
+        </div>
+
+        <h3>Kết Luận</h3>
+        <p><a href="https://taixiuonline.fans/" class="keyword-link">Tài xỉu online</a> Đổi Thưởng Xanh Chín không chỉ là một trò chơi may rủi đơn thuần, mà còn là một sân chơi giải trí đầy kịch tính, nơi bạn có thể thử thách vận may và kỹ năng phán đoán của mình. Hãy lựa chọn một địa chỉ uy tín, tận hưởng những giây phút thư giãn và biết điểm dừng đúng lúc để trải nghiệm thực sự lành mạnh và bổ ích.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Tài Xỉu Online. Tất cả quyền được bảo lưu.</p>
+        <p>Chơi một cách có trách nhiệm.</p>
+    </footer>
+</body>
+</html>
